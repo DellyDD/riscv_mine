@@ -49,7 +49,7 @@ always @(posedge sclk) begin
 	clk =~clk;
 	end
 end*/
-//==================================cpu inst port========================
+//==================================cpu inst port=========================
 	wire [31:0]  pc_out;
 	wire [31:0]  ins1;
 	wire [31:0]  IF_ID_pc;  
